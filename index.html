@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/components/logo.webp" />
+  <link rel="preload" as="image" href="/assets/icons/components/logo.webp" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stream DFS</title>
+
+
+
+
+
+  <script>
+    (function () {
+      const theme = localStorage.getItem("theme") || "light";
+      document.documentElement.classList.toggle("dark", theme === "dark");
+    })();
+  </script>
+
+  <style>
+    .dark {
+      --color-background: #1f1f1f;
+    }
+
+
+    #initial-loader {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: var(--color-background);
+      z-index: 9999;
+      transition: opacity 0.3s ease-out;
+    }
+
+    #initial-loader.fade-out {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .loader-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .loader-logo {
+      width: 200px;
+      height: auto;
+      animation: pulse 0.8s ease-in-out infinite;
+    }
+
+    .loader-text {
+      margin-top: 16px;
+      font-size: 1rem;
+      font-family: sans-serif;
+      color: var(--color-foreground);
+      /* gold brand color */
+      letter-spacing: 1px;
+      animation: fade 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        transform: scale(1);
+        opacity: 0.9;
+      }
+
+      50% {
+        transform: scale(1.1);
+        opacity: 1;
+      }
+    }
+
+    @keyframes fade {
+
+      0%,
+      100% {
+        opacity: 0.5;
+      }
+
+      50% {
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+
+<body class="">
+  <!-- Initial Loader -->
+  <div id="initial-loader">
+    <div class="loader-content">
+      <img src="/assets/images/png/FanStream.png" alt="DraftnLotto Logo" class="loader-logo" />
+      <p class="loader-text">Loading...</p>
+    </div>
+  </div>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>

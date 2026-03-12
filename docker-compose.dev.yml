@@ -1,0 +1,20 @@
+version: "3.8"
+
+services:
+  frontend:
+    container_name: vite-frontend-dev
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: builder
+      args:
+        NODE_ENV: development
+    ports:
+      - "8080:8080"     # Vite dev server
+      - "24678:24678"   # Vite HMR (Hot Module Replacement)
+    volumes:
+      - .:/home/node/app                 # Mount your code for live editing
+      - /home/node/app/node_modules      # Prevent conflict with host's node_modules
+    environment:
+      - NODE_ENV=development
+    command: ["npm", "run", "dev"]

@@ -1,0 +1,239 @@
+{
+  "welcome": "hey divya",
+  "profile": {
+    "MyProfile": "My Profile",
+    "generalSettings": "General Settings",
+    "ChangePassword": "Change Password",
+    "KYC": "KYC",
+    "logout": "Logout",
+    "myLineup":"My Lineup",
+    "kycVerification": "KYC Verification",
+    "transactions":"Transactions"
+  },
+  "formFields": {
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "userName": "User Name",
+    "emailAddress": "Email Address",
+    "contact": "Contact",
+    "dateOfBirth": "Date Of Birth",
+    "country": "Country",
+    "update": "Update",
+    "cancel": "Cancel",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "confirmpassword": "Confirm password"
+  },
+  "placeholders": {
+    "firstName": "Enter your first name",
+    "lastName": "Enter your last name",
+    "userName": "Enter your User name",
+    "emailAddress": "Enter your email",
+    "contact": "+91",
+    "dateOfBirth": "Select your date of birth",
+    "country": "Select Country",
+    "update": "Update",
+    "cancel": "Cancel",
+
+    "currentPassword": "Enter your Current Password",
+    "newPassword": "Enter your New Password",
+    "confirmpassword": "Enter your Confirm password",
+
+    "searchbyPlayer": "Search by  Player",
+    "typeAmessage": "Type a message..."
+  },
+  "validation": {
+    "firstName": {
+      "required": "First name is required",
+      "min": "First name must be at least 2 characters long",
+      "max": "First name cannot exceed 50 characters",
+      "pattern": "First name must contain only alphabets (A-Z, a-z)"
+    },
+    "lastName": {
+      "required": "Last name is required",
+      "min": "Last name must be at least 2 characters long",
+      "max": "Last name cannot exceed 50 characters",
+      "pattern": "Last name must contain only alphabets (A-Z, a-z)"
+    },
+    "username": {
+      "required": "User name is required",
+      "pattern": "Username must contain only alphabets (A-Z, a-z) and numbers (0-9)"
+    },
+    "email": {
+      "required": "Email is required",
+      "invalid": "Invalid email format"
+    },
+    "dateOfBirth": {
+      "required": "Date of birth is required",
+      "future": "Date of birth cannot be in the future",
+      "age": "You must be at least 13 years old"
+    },
+    "phone": {
+      "required": "Contact number is required",
+      "invalid": "Invalid contact number",
+      "min": "Contact number must be at least 7 digits",
+      "max": "Contact number must not exceed 15 digits"
+    },
+
+    "password": {
+      "requiredOld": "Current password is required",
+      "requiredNew": "New password is required",
+      "requiredConfirm": "Confirm your password",
+      "min": "Password must be at least 8 characters",
+      "max": "Password must not exceed 20 characters",
+      "pattern": "Password must contain at least one uppercase letter, one lowercase letter, one number, and one special character",
+      "match": "Passwords must match",
+      "sameError": "Old password and New password should not be same!"
+    }
+  },
+
+  "calendar": {
+    "months": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "days": ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"]
+  },
+  "buttonText": {
+    "upload": "Upload",
+    "previous": "Previous",
+    "submit": "Submit",
+    "next": "Next",
+    "loading": "Loading...",
+    "howToPlay": " How to Play",
+    "more": "More",
+    "less": "Less",
+    "cancel": "Cancel",
+    "logIn": "Log In",
+    "betPlacement":"Bet placement",
+    "getInTouch": "Get in Touch",
+    "reset": "Reset",
+    "apply": "Apply",
+    "continue": "Continue",
+    "playNow": " Play Now",
+    "gotIt": "Got it",
+    "submitlineup":"Submit Lineup"
+  },
+  "kyc": {
+    "selectOrdrag": "Select or drag & drop",
+    "yourFileShere": "your files here",
+    "rejectionReason: ": "Rejection Reason: "
+  },
+  "tabs": {
+    "NBA": "NBA",
+    "NFL": "NFL",
+    "MLB": "MLB",
+    "NHL": "NHL",
+    "UFC_MMA": "UFC/MMA",
+    "Tennis": "Tennis",
+    "Soccer": "Soccer",
+    "Popular": "Popular"
+  },
+  "stats": {
+    "passYards": "Pass Yards",
+    "rushYards": "Rush Yards",
+    "rushRecTDs": "Rush+Rec TDs",
+    "passTDs": "Pass TDs",
+    "receivingYards": "Receiving Yards",
+    "receptions": "Receptions",
+    "rushRecYds": "Rush+Rec Yds",
+    "passRushRecTDs": "Pass+Rush+Rec TDs",
+    "passAttempts": "Pass Attempts",
+    "passCompletions": "Pass Completions",
+    "INT": "INT",
+    "rushAttempts": "Rush Attempts",
+    "kickingPoints": "Kicking Points",
+    "longestRush": "Longest Rush",
+    "longestReception": "Longest Reception"
+  },
+  "tasks": {
+    "createAccount": "Create your StreamDFS account",
+    "firstDeposit": "Complete your first deposit to get started",
+    "submitLineup": "Submit your first lineup to claim bonus offer!"
+  },
+  "actions": {
+    "Deposit": "Deposit"
+  },
+  "taskStatus": {
+    "createAccount": true,
+    "firstDeposit": false,
+    "submitLineup": false
+  },
+  "noData": {
+    "noplayersfound": "No players found",
+    "clearsearch": "Clear search",
+    "TipNames": "Tip: Try names like",
+    "or": "or"
+  },
+
+  "matches": {
+    "currentLineup": "Current Lineup",
+    "noPlayersSelected": "No Players Selected",
+    "ClickPlayerstoleft": "Click players on the left to select them.",
+    "selectTwoPlayers": "Select atleast two players for lineup",
+    "reversionlineupDec": "Reversion lineup payouts are different than standard",
+    "autoAcceptDec": "Auto-accept projection changes",
+    "learnMore": "Learn more",
+    "entryFee": "Entry Fee",
+    "lowBalance": "Low Balance",
+    "toWin": "To Win",
+    "improve&Experience": "Improve your experience.",
+    "downloadOurApp": "Download our app.",
+    "contactWithFantasyProps": "Connect With Fantasy Pros",
+    "joinourNetwork&NeverMiss": "Join our network and never miss game",
+    "gameChangingUpdatesOrTournaments": " changing updates or tournaments."
+  },
+  "footer": {
+    "howInwork": "How in work",
+    "leaderboard": "Leaderboard",
+    "socialMedia": "Social Media",
+    "licenseInformation": "License Information",
+    "ExperienceThrillDec": "Experience the thrill of fantasy sports like never before! Whether",
+    "youLoveTimelessDec": "you love timeless classics or you're on the hunt for exciting new",
+    "gamesWereGotDec": "games, we’ve got something for everyone.",
+    "customerService": "Customer Service",
+    "customerService:": "Customer Service Contact:",
+    "support@XYZ.com": "support@XYZ.com",
+    "gambling": "Gambling can be addictive.",
+    "pleasePlayResponsibly": "Please play responsibly."
+  },
+  "upcomingGamesPopup": {
+    "cfbGames": "CFB Games",
+    "upcomingGames": "Upcoming Games",
+    "selectAll": "Select All"
+  },
+  "howToPlayPopup": {
+    "welcomeToStreamDFS": "Welcome to StreamDFS",
+    "ChoosePlayers": "Choose 2 or more players from any sport",
+    "pickMOREOrLESS": "Pick MORE or LESS on their projected stats"
+  },
+  "payNowPopup": {
+    "beatYourGrouptowin": "Beat your group to win!",
+    "LineupsArePlaced": "Lineups are placed into groups with other members' lineups. Get",
+    "firstPlaceDec": "first place in your group to win! In the event of a tie, the payout",
+    "isAdjusted": "is adjusted.",
+    "or": "OR",
+    "PickAperfect": "Pick a perfect lineup to win!",
+    "perfectLineups": "Perfect lineups always win the full payout, no questions asked!"
+  },
+  "chatSection": {
+    "chat": "Chat",
+    "chatRules": "Chat Rules",
+    "ruleOne": "Refrain from spamming, harassing, or using offensive language towards fellow users. Additionally, kindly avoid typing in all capital letters, as it can come across as shouting and is generally unpleasant.",
+    "ruleTwo": "Please refrain from begging for loans, rains, tips, or attempting to double coins.",
+    "ruleThree": "Engaging in any activities that could be interpreted as potential scams is strictly prohibited.",
+    "ruleFour": "Participating in advertising, trading, selling, buying, or promoting services is not allowed.",
+    "ruleFive": "Please refrain from using URL shorteners; ensure that you provide the full and original link.",
+    "ruleSix": "Kindly make use of the appropriate language chatrooms designated for specific languages."
+  }
+}

@@ -1,0 +1,792 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rasa:ital,wght@0,300..700;1,300..700&family=Roboto+Slab:wght@100..900&display=swap'); */
+@import url('https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap');
+@import "tailwindcss";
+
+/* Tailwind variables */
+@theme {
+
+  --color-ticker: #EDB230;
+
+
+  --color-primary: rgba(53, 197, 205, 1);
+  /* #35C5CD */
+  --color-primary-10: rgba(212, 175, 55, 0.1);
+  --color-primary-20: rgba(212, 175, 55, 0.2);
+  --color-primary-50: rgba(212, 175, 55, 0.5);
+  --color-primary-60: rgba(212, 175, 55, 0.6);
+  --color-primary-70: rgba(212, 175, 55, 0.7);
+  --color-primary-80: rgba(212, 175, 55, 0.8);
+  --color-primaryDark: rgba(64, 55, 23, 1);
+  --color-secondaryMain: rgba(26, 31, 44, 1);
+
+  --color-danger-500: rgba(220, 53, 69, 0.5);
+  --color-danger-150: rgba(149, 0, 0, 0.15);
+  --color-danger-300: rgba(255, 0, 0, 0.3);
+  --color-danger-900: rgba(95, 29, 29, 0);
+  --color-danger-1000: rgba(220, 53, 69, 1);
+
+  --color-default-300: rgba(82, 82, 91, 1);
+  --color-RaisinBlack: rgb(31 37 52);
+  --color-black: rgba(0, 0, 0, 1);
+  --color-black-200: rgba(0, 0, 0, 0.2);
+
+  --color-white-100: rgba(255, 255, 255, 0.1);
+  --color-white-200: rgba(255, 255, 255, 0.2);
+  --color-white-1000: rgba(255, 255, 255, 1);
+  --color-whiteOffset-1000: rgba(182, 182, 182, 1);
+
+  --color-whiteSmoke: rgba(242, 242, 242, 1);
+  /* #F2F2F2 */
+
+  --color-lightGray-1000: rgba(179, 179, 179, 1);
+  --color-darkGray-1000: rgba(131, 131, 131, 1);
+
+  --color-darkGray-900: rgba(162, 162, 162, 1);
+  /* #A2A2A2 */
+
+  --color-gray-500: rgba(157, 157, 157, 1);
+  --color-bluishGray-1000: rgba(31, 37, 52, 1);
+
+  --color-charcoalGray: rgba(38, 38, 38, 1);
+  /* #262626 */
+  --color-charcoalGray-700: rgba(38, 38, 38, 0.70);
+  /* #262626B5 */
+
+  --color-gainsBoro: rgba(227, 227, 227, 1);
+  /* #E3E3E3 */
+
+  --color-steelBlue: rgba(78, 122, 169, 1);
+  /* #4E7AA9 */
+
+  --color-cyanBlue-1000: rgba(50, 200, 255, 1);
+  /* --color-cyanDark-1000: rgba(0, 55, 76, 1); */
+  --color-darkSlateBlue: rgba(30, 37, 53, 1);
+  --color-darkSlateBlue-100: rgba(68, 81, 113, 0.1);
+  --color-mutedBlue-100: rgba(85, 108, 164, 0.1);
+  --color-gunmetalTealTransparent: rgba(0, 55, 76, 0);
+  --color-darkTeal-100: rgba(0, 55, 76, 0.1);
+  --color-vividPurple-100: rgba(74, 6, 162, 1);
+  --color-bluishPurple-100: rgba(151, 71, 255, 0.1);
+  --color-charcoalBlue: rgba(56, 67, 94, 1);
+  --color-charcoalBlue-400: rgba(56, 67, 94, 0.4);
+  --color-Gunmetal: rgba(30, 36, 51, 1);
+  --color-NavajoWhite: rgba(255, 248, 245, 1);
+  --color-RoyalPurple: rgba(77, 27, 148, 1);
+  --color-DarkCharcoal: rgb(34, 40, 59, 1);
+  --color-darkBluish: (35, 42, 61, 1);
+  --color-Linen: rgba(249, 196, 120, 1);
+  --color-MediumGreen: rgba(26, 207, 59, 1);
+  --color-BlueTint-50: rgba(72, 91, 255, 0.05);
+  --color-BlueTintRepeat-50: rgba(125, 137, 246, 0.5);
+  --color-RichBlack: rgba(5, 40, 58, 1);
+  --color-Goldenrod: rgba(191, 124, 24, 1);
+  --color-SaddleBrown: rgba(113, 75, 18, 1);
+
+  --color-FooterBg: rgba(243, 243, 243, 1);
+  /* #F3F3F3 */
+  --color-FooterHeadBg: rgba(229, 229, 229, 1);
+  --color-TextColor: rgba(38, 38, 38, 1);
+  --color-FooterText: rgba(66, 66, 66, 1);
+  --color-CardBorder: rgba(0, 174, 184, 1);
+  --playerGradientBg: linear-gradient(180deg, #D9D9D9 66.46%, rgba(115, 115, 115, 0) 97.37%);
+  --color-MatchesBg: rgba(248, 248, 248, 1);
+  --color-MatchesBorder: rgba(237, 237, 237, 1);
+  /* #EDEDED */
+  --color-AuthBg: rgba(53, 197, 205, 0.88);
+  --color-InputBg: rgba(250, 250, 250, 1);
+  --color-InputBorder: rgba(234, 234, 234, 1);
+  --color-InputPlaceholder: rgba(165, 165, 165, 1);
+  --color-GreyText: rgba(108, 108, 108, 1);
+  --color-ChatBg: rgba(246, 246, 246, 1);
+  --color-ChatTextareaBg: rgba(53, 197, 205, 0.2);
+
+  --navLinkGradientBg: linear-gradient(90deg, #00374C -15.14%, rgba(0, 55, 76, 0.1) 84.11%, rgba(0, 55, 76, 0) 141.08%);
+  --sidebarBgGradient: linear-gradient(0.84deg, rgba(68, 81, 113, 0.1) 0.72%, rgba(85, 108, 164, 0.1) 181%);
+  --sidebarBgGradient: linear-gradient(red, yellow);
+  --intpuShadow: 0px 0px 10px 0px rgba(249, 196, 120, 1) inset;
+  --color-BallShadow: 0px 3px 6.2px 0px rgba(0, 0, 0, 0.25);
+
+  /* Breakepoint variables */
+  --breakpoint-xs: 575.98px;
+  --breakpoint-sm: 640.98px;
+  --breakpoint-md: 991.98px;
+  --breakpoint-lg: 1199.98px;
+  --breakpoint-xl: 1299.98px;
+  --breakpoint-2xl: 1536.98px;
+
+  --headerHeight: 4.875rem;
+  --profilesideBarWidth: 20.625rem;
+  --sideNavBarWidth: 4.5rem;
+  --sideNavBarWidthExpand: 17.188rem;
+  --mobileNavbar: 4.875rem;
+  --containerWidth: 92.125rem;
+  --rasaFont: "Rasa",
+    serif;
+  --sb-size: 0.25rem;
+  --large-screen: 112.5rem;
+  /* --ChatWidth: 21.5rem; */
+  --ChatWidth: 20rem;
+
+
+
+
+
+
+
+
+
+  /* Stream DFS */
+
+
+  /* base */
+  --color-background: #ffffff;
+  --color-foreground: #1f1f1f;
+
+  --color-card: #ffffff;
+  --color-card-foreground: #1f1f1f;
+
+  --color-popover: #ffffff;
+  --color-popover-foreground: #1f1f1f;
+
+  /* brand */
+  --color-primary: #4fb4c8;
+  --color-primary-foreground: #fafafa;
+
+  --color-secondary: #4fb4c8;
+  --color-secondary-foreground: #ffffff;
+
+  /* muted / accent */
+  --color-muted: #f5f5f5;
+  --color-muted-foreground: #8e8e8e;
+
+  --color-accent: #f0f0f0;
+  --color-accent-foreground: #2a2a2a;
+
+  /* destructive */
+  --color-destructive: #e5484d;
+  --color-destructive-foreground: #ffffff;
+
+  /* borders & inputs */
+  --color-border: #e5e5e5;
+  --color-input: white;
+  --color-ring: #b3b3b3;
+
+  /* charts */
+  --color-chart-1: #8faeff;
+  --color-chart-2: #4f7cff;
+  --color-chart-3: #3b6dff;
+  --color-chart-4: #2f5eff;
+  --color-chart-5: #244ee0;
+
+  /* sidebar */
+  --color-sidebar: #fafafa;
+  --color-sidebar-foreground: #1f1f1f;
+  --color-sidebar-primary: #2a2a2a;
+  --color-sidebar-primary-foreground: #fafafa;
+  --color-sidebar-accent: #f5f5f5;
+  --color-sidebar-accent-foreground: #2a2a2a;
+  --color-sidebar-border: #e5e5e5;
+  --color-sidebar-ring: #b3b3b3;
+
+  /* fonts */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+
+  /* radius */
+  --radius-sm: calc(0.625rem - 4px);
+  --radius-md: calc(0.625rem - 2px);
+  --radius-lg: 0.625rem;
+  --radius-xl: calc(0.625rem + 4px);
+
+  /* shadows */
+  --shadow-2xs: 0 1px 3px 0 rgba(0, 0, 0, 0.01);
+  --shadow-xs: 0 1px 3px 0 rgba(0, 0, 0, 0.01);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.02),
+    0 1px 2px -1px rgba(0, 0, 0, 0.02);
+  --shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.02),
+    0 1px 2px -1px rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 1px 3px 0 rgba(0, 0, 0, 0.02),
+    0 2px 4px -1px rgba(0, 0, 0, 0.02);
+  --shadow-lg: 0 1px 3px 0 rgba(0, 0, 0, 0.02),
+    0 4px 6px -1px rgba(0, 0, 0, 0.02);
+  --shadow-xl: 0 1px 3px 0 rgba(0, 0, 0, 0.02),
+    0 8px 10px -1px rgba(0, 0, 0, 0.02);
+  --shadow-2xl: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+
+
+
+  --color-section: var(--color-accent);
+
+  --color-icon: white;
+  --color-icon-border: var(--color-cyan-200);
+  --color-icon-text: #4fb4c8;
+  --border-width-icon-btn: 2.5px;
+
+
+  --color-filters: white;
+  --color-filters-border: var(--color-gray-200);
+
+
+  --border-width-card: 2px;
+  --color-player-card-background: #35C5CD1F;
+  --color-player-card-foreground: var(--color-gray-800);
+  --color-player-card-foreground-600: var(--color-gray-600);
+
+
+
+
+  --color-sub-accent: #DFDFDF;
+  --color-sub-accent-foreground: #262626;
+
+
+  --color-player-card-list: #fff8f8;
+
+  --color-player-card-list-foreground: var(--color-gray-800);
+  --color-player-card-list-foreground-600: var(--color-gray-600);
+  --color-player-card-list-foreground-500: var(--color-gray-500);
+  --color-player-card-list-foreground-700: var(--color-gray-700);
+
+
+  --color-gray-to-white-100: var(--color-gray-100);
+  --color-gray-to-white-300: var(--color-gray-300);
+  --color-gray-to-white-500: var(--color-gray-500);
+  --color-gray-to-white-600: var(--color-gray-600);
+  --color-gray-to-white-700: var(--color-gray-700);
+  --color-gray-to-white-900: var(--color-gray-900);
+
+
+  --color-auth-modal-bg: rgb(205 218 244);
+
+
+  --color-state-hover: var(--color-sub-accent);
+  --color-state-hover-dark: ##F0FDFA;
+
+
+
+  --color-lineup-card: #E3F5F6;
+
+  --color-profile-pages: #F7F8FA;
+
+  --color-disabled: #F9FAFB;
+
+
+
+
+  --color-table-rows: var(--color-gray-50);
+  --color-table: white;
+
+
+  --color-auth-back-color: rgb(124 235 241);
+
+
+  --color-modal-background: #EDEDED;
+
+  --color-player-details-table-header: #E8F9FA;
+
+  --color-primary-text-to-white: #4fb4c8;
+
+
+  --color-timer-counter: red;
+
+  --color-live: 142 71% 45%;
+  --color-live-glow: 142 71% 45%;
+
+
+
+}
+
+
+.dark {
+
+
+
+  /* base */
+  --color-background: #1f1f1f;
+  --color-foreground: #fafafa;
+
+  --color-card: #2a2a2a;
+  --color-card-foreground: #fafafa;
+
+  --color-popover: #3a3a3a;
+  --color-popover-foreground: #fafafa;
+
+  /* brand */
+  --color-primary: #4fb4c8;
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #4fb4c8;
+  --color-secondary-foreground: #ffffff;
+
+  /* muted / accent */
+  --color-muted: #3a3a3a;
+  --color-muted-foreground: #b3b3b3;
+
+  --color-accent: #3f3636;
+  --color-accent-foreground: #fafafa;
+
+  /* destructive */
+  --color-destructive: #f2554a;
+  --color-destructive-foreground: #fafafa;
+
+  /* borders & inputs */
+  --color-border: #464646;
+  --color-input: #22272B;
+  --color-ring: #8e8e8e;
+
+  /* charts */
+  --color-chart-1: #8faeff;
+  --color-chart-2: #4f7cff;
+  --color-chart-3: #3b6dff;
+  --color-chart-4: #2f5eff;
+  --color-chart-5: #244ee0;
+
+  /* sidebar */
+  --color-sidebar: #2a2a2a;
+  --color-sidebar-foreground: #fafafa;
+  --color-sidebar-primary: #5b6cff;
+  --color-sidebar-primary-foreground: #fafafa;
+  --color-sidebar-accent: #3a3a3a;
+  --color-sidebar-accent-foreground: #fafafa;
+  --color-sidebar-border: #464646;
+  --color-sidebar-ring: #6f6f6f;
+
+  /* fonts */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+
+  /* radius */
+  --radius-sm: calc(0.625rem - 4px);
+  --radius-md: calc(0.625rem - 2px);
+  --radius-lg: 0.625rem;
+  --radius-xl: calc(0.625rem + 4px);
+
+  /* shadows */
+  --shadow-2xs: 0 1px 3px 0 rgba(0, 0, 0, 0.15);
+  --shadow-xs: 0 1px 3px 0 rgba(0, 0, 0, 0.15);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.25),
+    0 1px 2px -1px rgba(0, 0, 0, 0.25);
+  --shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.25),
+    0 1px 2px -1px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 1px 3px 0 rgba(0, 0, 0, 0.25),
+    0 2px 4px -1px rgba(0, 0, 0, 0.25);
+  --shadow-lg: 0 1px 3px 0 rgba(0, 0, 0, 0.25),
+    0 4px 6px -1px rgba(0, 0, 0, 0.25);
+  --shadow-xl: 0 1px 3px 0 rgba(0, 0, 0, 0.25),
+    0 8px 10px -1px rgba(0, 0, 0, 0.25);
+  --shadow-2xl: 0 1px 3px 0 rgba(0, 0, 0, 0.35);
+
+
+
+  --color-section: transparent;
+
+  --color-icon: transparent;
+  --color-icon-border: transparent;
+  --border-width-icon-btn: 0px;
+  --color-icon-text: white;
+
+
+
+  --color-filters: var(--color-muted);
+  --color-filters-border: transparent;
+
+
+
+  --border-width-card: 0px;
+  --color-player-card-background: #1E6F73;
+  --color-player-card-foreground: var(--color-foreground);
+  --color-player-card-foreground-600: var(--color-foreground);
+
+
+
+  --color-sub-accent: #524a4a;
+  --color-sub-accent-foreground: white;
+
+
+  --color-player-card-list: #1E6F73;
+  --color-player-card-list-foreground: var(--color-foreground);
+  --color-player-card-list-foreground-600: var(--color-foreground);
+  --color-player-card-list-foreground-500: var(--color-foreground);
+  --color-player-card-list-foreground-700: var(--color-foreground);
+
+
+
+
+
+  --color-gray-to-white-300: var(--color-foreground);
+  --color-gray-to-white-500: var(--color-foreground);
+  --color-gray-to-white-600: var(--color-foreground);
+  --color-gray-to-white-700: var(--color-foreground);
+  --color-gray-to-white-900: var(--color-foreground);
+
+
+  --color-auth-modal-bg: var(--color-background);
+
+  --color-state-hover: #524a4a;
+  --color-state-hover-dark: #261f1f;
+
+  --color-lineup-card: var(--color-player-card-background);
+
+
+  --color-profile-pages: var(--color-background);
+
+
+  --color-disabled: #28282A;
+
+
+
+  --color-table-rows: var(--color-card);
+  --color-table: #212123;
+
+
+  --color-TextColor: white;
+
+  --color-auth-back-color: var(--color-background);
+
+  --color-modal-background: var(--color-card);
+
+  --color-player-details-table-header: var(--color-sub-accent);
+
+
+  --color-primary-text-to-white: white;
+
+  --color-timer-counter: #e76464
+}
+
+
+
+
+
+
+
+
+/* Root variables */
+:root {
+
+  @media screen and (max-width: var(--breakpoint-xs)) {}
+
+  @media screen and (max-width: var(--breakpoint-sm)) {}
+
+  @media screen and (max-width: var(--breakpoint-md)) {}
+
+  @media screen and (max-width: var(--breakpoint-lg)) {}
+
+  @media screen and (max-width: var(--breakpoint-xl)) {}
+
+  @media screen and (min-width: var(--breakpoint-2xl)) {}
+
+  /* color variable for root */
+  --primary: rgba(212, 175, 55, 1);
+  --secondaryMain: rgba(26, 31, 44, 1);
+  --Gunmetal: rgba(30, 36, 51, 1);
+
+  --scrollbar-track-bg:var(--sidebarBgGradient);
+  --sb-thumb-color:var(--color-darkGray-900);
+  --navLinkGradientBg: linear-gradient(90deg, #00374C -15.14%, rgba(0, 55, 76, 0.1) 84.11%, rgba(0, 55, 76, 0) 141.08%);
+  --sidebarBgGradient: linear-gradient(0.84deg, rgba(68, 81, 113, 0.1) 0.72%, rgba(85, 108, 164, 0.1) 181%);
+  --intpuShadow: 0px 0px 10px 0px rgba(249, 196, 120, 1) inset;
+  --headerHeight: 4.875rem;
+  --profilesideBarWidth: 20.625rem;
+  --sideNavBarWidth: 4.5rem;
+  --sideNavBarWidthExpand: 17.188rem;
+  --mobileNavbar: 4.875rem;
+  --containerWidth: 92.125rem;
+  --rasaFont: "Rasa",
+  serif;
+  --sb-size:0.25rem;
+  --large-screen:112.5rem;
+  /* --ChatWidth: 21.5rem; */
+  --ChatWidth: 20rem;
+
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    color: var(--color-white);
+  }
+} */
+
+body {
+  font-family: "Gabarito";
+
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  /* color-scheme: dark; */
+}
+
+.rasa-font {
+  font-family: var(--rasaFont);
+}
+
+.scrollbar-hide {
+  @media screen and (max-width:991px) {
+    scrollbar-width: none;
+  }
+}
+
+.w-8 {
+  width: 2rem;
+}
+
+.h-8 {
+  height: 2rem;
+}
+
+.pb-2 {
+  padding-bottom: .5rem;
+}
+
+.body-bg {
+  background: var(--secondaryMain) url('../public/assets/images/webp/body-bg.webp');
+}
+
+.bg-current-jackpot-bg {
+  background: var(--Gunmetal) url('../public/assets/images/webp/BoldBoinsBackground.webp');
+  background-position: center;
+}
+
+.navLinkGradientBg:hover,
+.navLinkGradientBg {
+  background: var(--navLinkGradientBg);
+}
+
+.sidebarBgGradient {
+  background: var(--sidebarBgGradient) !important;
+}
+
+::-webkit-scrollbar {
+  width: var(--sb-size);
+  height: 0.375rem;
+  transition: 500ms all ease-in-out;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track-bg);
+  border-radius: var(--sb-size);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--sb-thumb-color);
+  border: 2px solid var(--scrollbar-track-bg);
+  border-radius: var(--sb-size);
+}
+
+.custom-blur::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  display: block;
+  filter: blur(1000px);
+  position: absolute;
+  left: 0;
+  top: 0;
+  background: var(--sidebarBgGradient);
+
+}
+
+/* Prevent HeroUI default close button from rendering */
+.hero-modal [data-close-button],
+.hero-modal button[aria-label="Close"],
+.hero-modal .close-button {
+  display: none !important;
+}
+
+/* input:-webkit-autofill { */
+/* color: var(--color-gray-500) !important;
+  overflow: hidden;
+  border-radius: 5px; */
+/* border-color: var(--color-cyanDark-1000) !important; */
+/* background-color: var(--color-cyanDark-1000) !important; */
+/* -webkit-box-shadow: 0 0 0px 1000px var(--color-cyanDark-1000) inset !important; */
+/* -webkit-text-fill-color: #fff !important; */
+/* optional, to force text color */
+/* transition: background-color 5000s ease-in-out 0s; */
+/* prevent flashing */
+/* } */
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-text-fill-color: #262626 !important;
+  /* Text black */
+  -webkit-box-shadow: 0 0 0px 1000px #FAFAFA inset !important;
+  /* Background white */
+  box-shadow: 0 0 0px 1000px #FAFAFA inset !important;
+  caret-color: #000000 !important;
+  transition: none !important;
+  /* Remove the long transition hack */
+}
+
+
+
+.bg-linear-none {
+  @media screen and (max-width:991px) {
+    background-image: none;
+  }
+}
+
+.react-tel-input .flag-dropdown.open .selected-flag,
+.react-tel-input .selected-flag:hover,
+.react-tel-input .selected-flag:focus,
+.react-tel-input .country-list .country:hover {
+  background-color: transparent !important;
+  border: 1px solid var(--color-primary);
+  color: var(--color-primary);
+}
+
+.react-tel-input .selected-flag {
+  border-radius: 13px 0 0 13px !important;
+}
+
+.react-tel-input .country-list .country.highlight {
+  background-color: var(--color-primary) !important;
+}
+
+
+.react-tel-input .country-list .country {
+  color: var(--color-foreground);
+}
+
+.first-top-1 {
+  position: relative;
+  top: 2px;
+}
+
+.flex-auto {
+  flex: 0 0 auto !important;
+}
+
+.arrowleft-btn-gradient {
+  background: linear-gradient(90deg, var(--color-RaisinBlack) 50.19%, #3a3d4700 83.33%);
+}
+
+.arrow-right-btn-gradient {
+  background: linear-gradient(270deg, var(--color-RaisinBlack) 50.19%, #3a3d4700 83.33%);
+}
+
+.BallShadow {
+  box-shadow: var(--color-BallShadow);
+}
+
+.BallSInnerhadow {
+  box-shadow: 0px 2px 3px 0px rgba(0, 0, 0, 0.7);
+}
+
+.playerGradientBg {
+  background: var(--playerGradientBg);
+}
+
+.fade-bottom-mask {
+  mask-image: linear-gradient(to bottom, black 50%, transparent 95%);
+  -webkit-mask-image: linear-gradient(to bottom, black 50%, transparent 95%);
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+  /* Firefox */
+  -ms-overflow-style: none;
+  /* IE and Edge */
+
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari */
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  /* IE & Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #35C5CD;
+  /* your color */
+  border-radius: 20px;
+}
+
+.custom-scrollbar {
+  scrollbar-color: #35C5CD transparent;
+  /* Firefox */
+  scrollbar-width: thin;
+}
+
+
+
+
+.icons {
+  width: 2.5rem;
+  height: 2.5rem;
+  min-height: 2.5rem;
+  min-width: 2.5rem;
+  padding: 0;
+  background-color: var(--color-icon);
+  border-color: var(--color-icon-border);
+  border-width: var(--border-width-icon-btn);
+  cursor: pointer;
+  color: var(--color-icon-text);
+  border-radius: 50%;
+}
+
+
+.auth-pages-back {
+  background-color: var(--color-background);
+
+  background-position: center;
+  background-size: cover;
+}
+
+/* sm and up (≥ 640px) */
+@media (min-width: 640px) {
+  .auth-pages-back {
+    background-color: var(--color-auth-back-color);
+  }
+}
+
+/* default / mobile */
+@media (max-width: 639px) {
+  .auth-pages-back {
+    background-image: url(/assets/images/png/mobile-auth-bg.jpg);
+  }
+}
+
+
+
+.cms-content * {
+  all: revert;
+}
+
+
+
+.notification-card {
+  background-image: radial-gradient(85.75% 170.25% at 0% 100%, rgb(202 229 234 / 61%) 0%, rgba(35, 238, 136, 0) 100%);
+  /* background-color: var(--color-secondary); */
+}
+
+
+.dark .notification-card {
+  background-image: radial-gradient(85.75% 170.25% at 0% 100%, rgb(55 77 81 / 68%) 0%, rgba(35, 238, 136, 0) 100%);
+}
